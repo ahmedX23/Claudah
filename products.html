@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | JM PRIME</title>
+  <meta name="description" content="Browse JM PRIME's digital products, courses, templates and creative assets. Filter by category or search.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Products | JM PRIME">
+  <meta property="og:description" content="Browse JM PRIME's digital products, courses, templates and creative assets.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="products">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div id="marquee" class="marquee"></div>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Catalog</p>
+        <h1 class="page-title">Products &amp; Courses</h1>
+        <p class="page-lead">Explore our digital products, learning resources and creative assets. Each product opens on its own page.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2.5rem">
+      <div class="container">
+        <div class="toolbar">
+          <div id="category-filters" class="chips" role="group" aria-label="Filter by category"></div>
+          <div class="search">
+            <label for="product-search" class="visually-hidden">Search products</label>
+            <input id="product-search" type="search" placeholder="Search products…" autocomplete="off">
+          </div>
+        </div>
+
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+
+        <div id="product-grid" class="product-grid"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p>No products match your search.</p>
+          <button id="reset-search" class="btn btn--ghost" type="button">Clear search and filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>
